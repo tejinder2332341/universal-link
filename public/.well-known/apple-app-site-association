@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "A2RLQCA74C.com.1gen.OneGenverse",
+        "paths": [
+          "/auth/OTP",
+          "/auth/OTP/*",
+          "/auth/OTP?t=*"
+        ]
+      }
+    ]
+  }
+}
